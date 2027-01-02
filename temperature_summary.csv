@@ -1,0 +1,5 @@
+cooling_method,mean,median,min,max
+Forced Air,39.04,39.7,12.4,67.4
+Heatsink,42.13,43.0,13.3,70.9
+Liquid Cooled,33.95,34.8,3.5,61.0
+Passive Air,49.87,50.3,21.2,79.2
